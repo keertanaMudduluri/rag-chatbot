@@ -1,0 +1,9 @@
+Cloud computing is the delivery of computing resources such as servers, storage, databases, networking, and software over the internet. Instead of buying and maintaining physical infrastructure, organizations can rent resources from cloud providers and scale them as demand changes. This helps teams move faster and avoid large upfront hardware costs.
+
+Infrastructure as a Service provides virtual machines, networks, and storage. Platform as a Service provides managed environments for deploying applications. Software as a Service provides complete applications that users access through a browser or API. Serverless computing lets developers run code without managing servers directly.
+
+Cloud reliability improves when systems are designed for failure. Good practices include using multiple availability zones, automated backups, health checks, load balancing, monitoring, and disaster recovery plans. Applications should be able to restart cleanly and handle temporary service failures.
+
+Cloud security follows a shared responsibility model. The cloud provider secures the underlying infrastructure, while the customer is responsible for securing application code, access permissions, data, and configuration. Identity and access management is especially important because excessive permissions can create serious risk.
+
+Cost management is an important part of cloud operations. Teams should monitor usage, right-size resources, shut down unused environments, set budgets, and choose pricing models that match workload patterns. A well-managed cloud system balances performance, reliability, security, and cost.

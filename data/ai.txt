@@ -1,0 +1,9 @@
+Artificial intelligence is the field of building computer systems that can perform tasks normally associated with human intelligence. These tasks include understanding language, recognizing images, making decisions, planning actions, and learning from examples. Modern AI systems often combine algorithms, data, and computing power to produce useful predictions or responses.
+
+Retrieval-augmented generation, often called RAG, is a common AI pattern for reducing hallucinations in chatbot applications. Instead of asking a language model to answer from memory alone, the application first retrieves relevant text from a trusted knowledge base. The model then receives that retrieved context and is instructed to answer only from that context.
+
+AI chatbots are most reliable when their scope is clear. A support chatbot for a company should use company documents, policy pages, product manuals, or help center articles as its source of truth. If the retrieved documents do not contain an answer, the chatbot should clearly say that the information is not available rather than inventing details.
+
+Generative AI can create text, images, code, audio, and other content. It is powerful for drafting, summarizing, brainstorming, and explaining concepts. However, generative models can make mistakes, so production systems need guardrails such as grounding prompts, retrieval, evaluation, human review, and monitoring.
+
+Responsible AI development focuses on fairness, transparency, privacy, security, and human oversight. Teams should test systems with realistic user questions, document known limitations, and provide clear ways for users to report incorrect or harmful responses.

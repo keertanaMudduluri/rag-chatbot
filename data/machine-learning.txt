@@ -1,0 +1,9 @@
+Machine learning is a branch of artificial intelligence where systems learn patterns from data instead of being explicitly programmed for every rule. A machine learning model is trained on examples and then used to make predictions or decisions on new inputs. Common use cases include recommendations, fraud detection, demand forecasting, image classification, and natural language processing.
+
+Supervised learning uses labeled training data. Each example includes an input and the correct output, such as an email and a label saying whether it is spam. The model learns to map inputs to outputs. Classification predicts categories, while regression predicts numeric values.
+
+Unsupervised learning works with data that does not have labels. It is often used to discover structure, group similar items, reduce dimensionality, or find unusual patterns. Clustering is a common unsupervised technique that groups data points based on similarity.
+
+Model evaluation is essential because a model that performs well on training data may fail on real-world data. Teams often split data into training, validation, and test sets. Metrics such as accuracy, precision, recall, F1 score, and mean squared error help measure performance depending on the task.
+
+Machine learning projects also require data cleaning, feature engineering, monitoring, and retraining. Data quality is often more important than algorithm complexity. If the training data is biased, incomplete, or outdated, the model can produce unreliable results.

@@ -1,0 +1,9 @@
+Cybersecurity is the practice of protecting systems, networks, applications, and data from unauthorized access, misuse, disruption, or destruction. It includes technical controls, policies, training, monitoring, and incident response. Security is strongest when it is treated as an ongoing process rather than a one-time checklist.
+
+Common threats include phishing, malware, ransomware, credential theft, insecure software, misconfigured cloud services, and social engineering. Attackers often look for weak passwords, unpatched systems, exposed secrets, and excessive permissions. Many breaches start with a small mistake that gives an attacker a foothold.
+
+Teams can reduce risk with multi-factor authentication, least-privilege access, encryption, secure backups, regular patching, vulnerability scanning, and security logging. Developers should avoid hardcoding secrets and should validate user input to reduce injection attacks. Secure defaults are important because users may not change settings.
+
+Incident response plans help organizations react quickly when something goes wrong. A useful plan defines how to detect incidents, contain damage, investigate root causes, notify stakeholders, recover systems, and learn from the event. Practicing the plan through tabletop exercises improves readiness.
+
+Security awareness training helps people recognize suspicious messages, protect credentials, and report problems early. Human behavior matters because attackers often target people rather than technology. A healthy security culture makes it easy to ask questions and report mistakes without fear.
